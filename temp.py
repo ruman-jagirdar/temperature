@@ -15,7 +15,9 @@ except ValueError:
 # Check temperature range
 if temperature < 15:
     print("Cold")
-elif 15 <= temperature <= 30:
-    print("Normal")
 else:
-    print("Hot")
+    # This else runs when temperature >= 15
+    if temperature <= 30:
+        print("Normal")
+    else:
+        print("Hot")
